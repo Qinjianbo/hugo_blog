@@ -15,3 +15,6 @@
 "MCP 从入门到精通":
   cover: cover-mcp.webp
   complete: true
+"AI Agent 从入门到精通":
+  cover: cover-ai-agent.webp
+  complete: false
