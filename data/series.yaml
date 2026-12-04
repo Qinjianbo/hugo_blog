@@ -18,3 +18,6 @@
 "AI Agent 从入门到精通":
   cover: cover-ai-agent.webp
   complete: true
+"AI 语音 Agent 从入门到精通":
+  cover: cover-voice-agent.webp
+  complete: false
