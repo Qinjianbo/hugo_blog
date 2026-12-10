@@ -21,3 +21,6 @@
 "AI 语音 Agent 从入门到精通":
   cover: cover-voice-agent.webp
   complete: true
+"AI 多模态生成从入门到精通":
+  cover: cover-multimodal-generation.webp
+  complete: false
