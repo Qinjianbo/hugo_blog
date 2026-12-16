@@ -24,3 +24,6 @@
 "AI 多模态生成从入门到精通":
   cover: cover-multimodal-generation.webp
   complete: true
+"模型微调从入门到精通":
+  cover: cover-fine-tuning.webp
+  complete: false
