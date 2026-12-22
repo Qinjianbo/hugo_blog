@@ -27,3 +27,6 @@
 "模型微调从入门到精通":
   cover: cover-fine-tuning.webp
   complete: true
+"提示词工程从入门到精通":
+  cover: cover-prompt-engineering.webp
+  complete: false
