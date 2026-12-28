@@ -30,3 +30,6 @@
 "提示词工程从入门到精通":
   cover: cover-prompt-engineering.webp
   complete: true
+"AI 应用上线从入门到精通":
+  cover: cover-ai-launch.webp
+  complete: false
